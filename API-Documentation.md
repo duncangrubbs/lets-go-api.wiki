@@ -14,31 +14,51 @@ Table of Contents
 - Event
 - User
 
+## Authorization
+All Javascript Web Tokens are to be sent in the `Authorization` request header in the format: `Authorization: Token yourToken`
+
+The header parser will __not__ not be able to parse tokens that are passed in a different way, and will throw an unauthorized exception.
+
 ## Avaliable Endpoints
 Base URL: `/api/v0`
 
-#### _GET_ Routes
-- `GET /auth:token`
+#### _GET_ Endpoints
+- `GET /auth/:token`
   - token: Valid JWT
   - returns: JSON data dump of user
-- `GET /events`
+
+- `GET /events/public/:page`
+  - page: Current page of events (PAGE_LIMIT = 40)
   - returns: List of public events
-- `GET /events/nearby:radius`
+
+- `GET /events/nearby/:radius`
   - radius: Integer, Miles
     - min: **1**, max: **50**
   - returns: List of events within the radius
     
-- `GET /api/events/search:query`
+- `GET /events/search/:query`
   - query: Query string
   - returns: List of events matching the query
 
-#### _POST_ Routes
+#### _POST_ Endpoints
 - `POST /auth/signup`
-- `POST /auth/login`
-- `POST /events/create`
-- `POST /events/delete`
+  - user: Valid User Object
+  - Returns: User that was saved to DB
 
-#### _PUT_ Routes
-- `PUT /events/edit`
-- `PUT /events/attend`
-- `PUT /auth/update:field`
+- `POST /auth/login`
+
+- `POST /events/create-event`
+  - event: Valid event object
+  - Returns: Event that was added to DB or failure
+
+- `POST /events/delete`
+  - eventID: ID of the event to delete
+
+#### _PUT_ Endpoints
+- `PUT /events/edit/:field`
+
+- `PUT /events/attend/`
+  - eventID: ID of the event to attend
+  - returns: Success status
+
+- `PUT /auth/update/:field`
