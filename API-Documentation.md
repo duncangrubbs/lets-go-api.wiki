@@ -34,7 +34,7 @@ Base URL: `/api/v0`
 - `GET /events/nearby/:radius`
   - radius: Integer, Miles
     - min: **1**, max: **50**
-  - returns: List of events within the radius
+  - returns: List of events within the provided radius
     
 - `GET /events/search/:query`
   - query: Query string
@@ -46,13 +46,14 @@ Base URL: `/api/v0`
   - Returns: User that was saved to DB
 
 - `POST /auth/login`
+  - user:
+    - email: Email of the user
+    - password: Password
+  - Returns: Valid JWT of the user
 
 - `POST /events/create-event`
   - event: Valid event object
   - Returns: Event that was added to DB or failure
-
-- `POST /events/delete`
-  - eventID: ID of the event to delete
 
 #### _PUT_ Endpoints
 - `PUT /events/edit/:field`
@@ -62,3 +63,7 @@ Base URL: `/api/v0`
   - returns: Success status
 
 - `PUT /auth/update/:field`
+
+#### _DELETE_ Endpoints
+- `DELETE /events`
+  - eventID: ID of the event to delete
