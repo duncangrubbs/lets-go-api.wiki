@@ -40,6 +40,10 @@ Base URL: `/api/v0`
   - query: Query string
   - returns: List of events matching the query
 
+- `GET /events/attendees/:id`
+  - id: Event ID
+  - returns: List of attendees (user objects) of that event
+
 #### _POST_ Endpoints
 - `POST /auth/signup`
   - user: Valid User Object
