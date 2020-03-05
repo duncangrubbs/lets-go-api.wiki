@@ -4,9 +4,10 @@
 Table of Contents
 - [Database Models](#db-models)
 - [Endpoints](#avaliable-endpoints)
-  - [GET Requests](#get-routes)
-  - [POST Requests](#post-routes)
-  - [PUT Requests](#put-routes)
+  - [GET Requests](#get-endpoints)
+  - [POST Requests](#post-endpoints)
+  - [PUT Requests](#put-endpoints)
+  - [DELETE Requests](#delete-endpoints)
 
 ---
 
