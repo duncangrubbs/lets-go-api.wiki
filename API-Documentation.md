@@ -67,7 +67,9 @@ Base URL: `/api/v0`
   - eventID: ID of the event to attend
   - returns: Success status
 
-- `PUT /auth/update/:field`
+- `PUT /auth/update`
+  - field: Object Field to be updated
+  - value: Value to be inserted into that field
 
 #### _DELETE_ Endpoints
 - `DELETE /events`
