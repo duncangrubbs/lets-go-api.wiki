@@ -48,17 +48,17 @@ Base URL: `/api/v0`
 #### _POST_ Endpoints
 - `POST /auth/signup`
   - user: Valid User Object
-  - Returns: User that was saved to DB
+  - returns: User that was saved to DB
 
 - `POST /auth/login`
   - user:
     - email: Email of the user
     - password: Password
-  - Returns: Valid JWT of the user
+  - returns: Valid JWT of the user
 
 - `POST /events/create-event`
   - event: Valid event object
-  - Returns: Event that was added to DB or failure
+  - returns: Event that was added to DB or failure
 
 #### _PUT_ Endpoints
 - `PUT /events/edit/:field`
