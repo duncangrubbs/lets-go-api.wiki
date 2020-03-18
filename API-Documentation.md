@@ -61,14 +61,16 @@ Base URL: `/api/v0`
   - returns: Event that was added to DB or failure
 
 #### _PUT_ Endpoints
-- `PUT /events/edit/:field`
+- `PUT /events/edit`
+  - fields: Array of fields to be updated
+  - values: Array of values to be inserted into those fields
 
 - `PUT /events/attend/`
   - eventID: ID of the event to attend
   - returns: Success status
 
 - `PUT /auth/update`
-  - fields: Array of object Fields to be updated
+  - fields: Array of fields to be updated
   - values: Array of values to be inserted into those fields
 
 #### _DELETE_ Endpoints
