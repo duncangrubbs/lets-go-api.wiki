@@ -68,8 +68,8 @@ Base URL: `/api/v0`
   - returns: Success status
 
 - `PUT /auth/update`
-  - field: Object Field to be updated
-  - value: Value to be inserted into that field
+  - fields: Array of object Fields to be updated
+  - values: Array of values to be inserted into those fields
 
 #### _DELETE_ Endpoints
 - `DELETE /events`
