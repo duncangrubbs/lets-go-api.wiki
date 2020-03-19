@@ -62,6 +62,7 @@ Base URL: `/api/v0`
 
 #### _PUT_ Endpoints
 - `PUT /events/edit`
+  - eventID: ID of the event to edit
   - fields: Array of fields to be updated
   - values: Array of values to be inserted into those fields
 
