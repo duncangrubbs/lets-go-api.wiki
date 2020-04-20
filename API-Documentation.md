@@ -50,6 +50,10 @@ _*Note that endpoints with `IMPL` next to them are deployed, and endpoints with 
   - page: Current page of events (PAGE_LIMIT = 40)
   - returns: List of public events
 
+- `GET /events/byIDs` _TODO_
+  - ids: List of event IDs
+  - returns: List of event objects from IDs
+
 - `GET /events/recommended/:page` _TODO_
   - page: Current page of events (PAGE_LIMIT = 40)
   - returns: List of recommended events
