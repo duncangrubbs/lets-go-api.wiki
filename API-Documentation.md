@@ -16,7 +16,7 @@
 - User
 
 ## Authorization
-We handle authorization through JSON Web Tokens. These are passed through the `Authorization` request header in the format: `Authorization: Token {token}`. This is a slight variation from the standard `Authorization: Bearer {token}`, and may be changed in `v1`, but until then keep in mind that the header parser will __not__ not be able to parse tokens that are passed in a different way, and will throw an unauthorized exception.
+We handle authorization through JSON Web Tokens. These are passed through the `Authorization` request header in the format: `Authorization: Bearer {token}`, keep in mind that the header parser will __not__ not be able to parse tokens that are passed in a different way, and will throw an unauthorized exception.
 
 #### Example
 ```javascript
